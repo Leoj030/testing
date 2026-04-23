@@ -1,0 +1,10 @@
+{
+    "aliases": {
+        "std": "~/.lute/typedefs/1.0.0/std", 
+        "c": "/home/wiz/projects/nova-projects/testing/", 
+        "lint": "~/.lute/typedefs/1.0.0/lint", 
+        "nova": "./lune_packages/nova", 
+        "pkg": "./lune_packages/", 
+        "lute": "~/.lute/typedefs/1.0.0/lute"
+    }
+}
